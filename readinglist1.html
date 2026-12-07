@@ -1,71 +1,111 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title></title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Reading List</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .reading-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            max-width: calc(1500px + 4rem);   /* three 500px covers + two gaps */
+            margin: 0 auto;
+        }
 
-        <div class="landing">  
-            <div class="header-container">
-            <div class="header-txt">            
+        .reading-book {
+            display: flex;
+            flex-direction: column;
+            width: calc((100% - 4rem) / 3);   /* three per row */
+            text-align: center;
+        }
+
+        .reading-book h3 {
+            font-size: 1.75rem;
+            margin: 0 0 1rem;
+        }
+
+        .reading-book h3 a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .reading-book img {
+            display: block;
+            width: 100%;
+            height: auto;
+            min-height: 0;
+            max-width: none;
+            max-height: none;
+            aspect-ratio: 5 / 8;              /* 500 x 800 */
+            object-fit: cover;
+            margin-top: auto;                 /* lines up covers in each row */
+        }
+
+        @media (max-width: 700px) {
+            .reading-book { width: 100%; max-width: 500px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="landing">
+        <div class="header-container">
+            <div class="header-txt">
                 <a href="bio.html" style="font-family: 'Courier New', Courier, monospace;">Maurice Pugh°</a>
             </div>
-            </div>
         </div>
-
-
-    <h2> Understanding passion beyond the metrics of economic incentive and global impact.</h2>
-    <div class="section">
-        <br>
-
-        <div class="book-list">
-            <h1><a href="wheat-corn.html">What money cant buy - Michael Sandel</a></h1>
-            <img src="readlinglist1imgs/whatmoneycantbuy.jpg" alt="A clear description of the image">
-        </div>
-
-        <div class="book-list">
-            <h1><a href="sie-exam.html">The tyranny of merit - Michael Sandel</a></h1>
-            <img src="readlinglist1imgs/thetyrannyofmerit.jpg" alt="A clear description of the image">
-        </div>
-
-        <div class="book-list">
-            <h1><a href="sie-exam.html">Working - Studs Terkel</a></h1>
-            <img src="readlinglist1imgs/working.jpg" alt="A clear description of the image">
-        </div>
-
-        <div class="book-list">
-            <h1><a href="sie-exam.html">The pleasures and sorrows of work <br> - Alain De Botton</a></h1>
-            <img src="readlinglist1imgs/pleasuresandsorrowsofwork.jpg" alt="A clear description of the image">
-        </div>
-
-        <div class="book-list">
-            <h1><a href="sie-exam.html">Flow - Mihaly Csikzentmihalyi</a></h1>
-            <img src="readlinglist1imgs/flow.png" alt="A clear description of the image">
-        </div>
-
-        <div class="book-list">
-            <h1><a href="sie-exam.html">The craftsman - Richard Sennett</a></h1>
-            <img src="readlinglist1imgs/thecraftsman.jpg" alt="A clear description of the image">
-        </div>
-
-        <div class="book-list">
-            <h1><a href="sie-exam.html">Finite and infinite games - James Carse</a></h1>
-            <img src="readlinglist1imgs/finiteandinfinitegmes.jpg" alt="A clear description of the image">
-        </div>
-
-        <div class="book-list">
-            <h1><a href="sie-exam.html">Four thousand weeks - Oliver Burkeman</a></h1>
-            <img src="readlinglist1imgs/fourthousandweeks.png" alt="A clear description of the image">
-        </div>
-      
     </div>
 
+    <h2>Understanding passion beyond the metrics of economic incentive and global impact.</h2>
 
-        <script src="" async defer></script>
-    </body>
+    <div class="reading-grid">
+
+        <div class="reading-book">
+            <h3><a href="wheat-corn.html">What money can&rsquo;t buy - Michael Sandel</a></h3>
+            <img src="readlinglist1imgs/whatmoneycantbuy.jpg" alt="Cover of What Money Can&rsquo;t Buy">
+        </div>
+
+        <div class="reading-book">
+            <h3><a href="sie-exam.html">The tyranny of merit - Michael Sandel</a></h3>
+            <img src="readlinglist1imgs/thetyrannyofmerit.jpg" alt="Cover of The Tyranny of Merit">
+        </div>
+
+        <div class="reading-book">
+            <h3><a href="sie-exam.html">Working - Studs Terkel</a></h3>
+            <img src="readlinglist1imgs/working.jpg" alt="Cover of Working">
+        </div>
+
+        <div class="reading-book">
+            <h3><a href="sie-exam.html">The pleasures and sorrows of work - Alain de Botton</a></h3>
+            <img src="readlinglist1imgs/pleasuresandsorrowsofwork.jpg" alt="Cover of The Pleasures and Sorrows of Work">
+        </div>
+
+        <div class="reading-book">
+            <h3><a href="sie-exam.html">Flow - Mihaly Csikszentmihalyi</a></h3>
+            <img src="readlinglist1imgs/flow.png" alt="Cover of Flow">
+        </div>
+
+        <div class="reading-book">
+            <h3><a href="sie-exam.html">The craftsman - Richard Sennett</a></h3>
+            <img src="readlinglist1imgs/thecraftsman.jpg" alt="Cover of The Craftsman">
+        </div>
+
+        <div class="reading-book">
+            <h3><a href="sie-exam.html">Finite and infinite games - James Carse</a></h3>
+            <img src="readlinglist1imgs/finiteandinfinitegmes.jpg" alt="Cover of Finite and Infinite Games">
+        </div>
+
+        <div class="reading-book">
+            <h3><a href="sie-exam.html">Four thousand weeks - Oliver Burkeman</a></h3>
+            <img src="readlinglist1imgs/fourthousandweeks.png" alt="Cover of Four Thousand Weeks">
+        </div>
+
+    </div>
+
+</body>
 </html>
