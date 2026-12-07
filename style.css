@@ -113,3 +113,9 @@ span {
 .container:hover h1 {
     background-color: yellow;
 }
+
+.container img {
+  max-width: 100%;
+  height: auto;
+  display: block; /* Removes tiny extra whitespace below the image */
+}
