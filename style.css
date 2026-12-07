@@ -128,3 +128,28 @@ span {
   display: block;
 }
 
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;               /* same space between columns and rows */
+}
+
+.book {
+  width: 312px;            /* every div is the same width */
+  margin: 0;
+  text-align: center;
+}
+
+.book h3 {
+  line-height: 1.25;
+  min-height: 2.5em;       /* reserves two lines for every title */
+  margin: 0 0 1rem;
+}
+
+.book img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 8;     /* keeps covers the same height */
+  object-fit: cover;
+}
