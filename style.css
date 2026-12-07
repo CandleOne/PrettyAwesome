@@ -152,4 +152,6 @@ span {
   width: 100%;
   aspect-ratio: 5 / 8;     /* keeps covers the same height */
   object-fit: cover;
+  width: 500px;
+  height: 800px;
 }
