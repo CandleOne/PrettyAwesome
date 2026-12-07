@@ -13,8 +13,9 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 2rem;
-            max-width: calc(1500px + 4rem);   /* three 500px covers + two gaps */
-            margin: 0 auto;
+            width: 75%;                       /* adjust to taste */
+            max-width: calc(1500px + 4rem);
+            margin: 0 auto;                   /* centers the grid */
         }
 
         .reading-book {
@@ -53,6 +54,7 @@
         }
 
         @media (max-width: 700px) {
+            .reading-grid { width: 90%; }
             .reading-book { width: 100%; max-width: 500px; }
         }
     </style>
