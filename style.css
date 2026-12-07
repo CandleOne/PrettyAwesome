@@ -87,6 +87,13 @@ span {
     justify-content: center;  /* Centers the containers */
 }
 
+.container {
+  display: grid;
+  place-items: center;
+  min-height: 400px; 
+}
+
+
 .container h1 {
     display: inline-block;
     width: fit-content;
@@ -115,9 +122,9 @@ span {
 }
 
 .container img {
-  width: 200px;       /* Replace with your first image's width */
-  height: 300px;      /* Replace with your first image's height */
-  object-fit: cover;  /* Prevents stretching by cropping excess edges cleanly */
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
   display: block;
 }
 
