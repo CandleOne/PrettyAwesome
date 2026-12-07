@@ -1,89 +1,115 @@
-<style>
-.book-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;               /* same space between columns and rows */
+@font-face { 
+    font-family: 'NimbusRoman'; 
+    src: url('fonts/NimbusRomNo9L-Med.otf') format('opentype'); 
+    font-weight: normal; 
+    font-style: normal; 
+} 
+
+h2 {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
 }
 
-.book {
-  width: 500px;            /* change this one number to resize the covers */
-  max-width: 100%;
-  margin: 0;
-  text-align: center;
+
+a { 
+    font-size: 18px; 
+    font-style: normal;
+    color: black;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    
+    /* Adds vertical and horizontal padding around the text */
+    padding: 8px 8px; 
+    /* Ensures vertical padding affects the background height */
+    display: inline-block; 
+} 
+
+
+p { 
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px; 
+} 
+
+span { 
+    background-color: yellow; 
+    display: inline-block; 
+    padding: 0 8px; 
+    width: fit-content; 
+    max-width: 0; 
+    font-family: 'NimbusRoman', serif; /* Added generic fallback */
+    overflow: hidden; 
+    white-space: nowrap; 
+    border-right: 3px solid #000; 
+    
+    /* Changed blinkCursor duration from 0.75s to 1.5s for a slower blink */
+    animation: 
+        typing 3s steps(30, end) forwards, 
+        blinkCursor 1.5s step-end infinite; 
+} 
+
+@keyframes typing { 
+    from { max-width: 0; } 
+    to { max-width: 100%; } 
+} 
+
+/* Adjusted keyframes to match the step-end timing perfectly */
+@keyframes blinkCursor { 
+    from, to { border-color: transparent; } 
+    50% { border-color: black; } 
+} 
+
+.header-txt { 
+    background-color: white; 
+    display: inline-block; 
+    border-right: none !important; 
+} 
+
+.header-txt:hover { 
+    background-color: yellow; 
+    cursor: pointer;
 }
 
-.book h3 {
-  font-size: 1.75rem;
-  line-height: 1.25;
-  min-height: 2.5em;       /* room for two lines, so covers line up */
-  margin: 0 0 1rem;
+
+.main-page-text { 
+    display: grid; 
+    place-items: center; 
+    height: 100vh; 
 }
 
-.book img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 5 / 8;     /* 500px wide gives 800px tall */
-  object-fit: cover;
+
+.section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;  /* Centers the containers */
 }
 
-.section .book-list .book img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-width: none;
-  max-height: none;
-  aspect-ratio: 5 / 8;
-  object-fit: cover;
+.container h1 {
+    display: inline-block;
+    width: fit-content;
+    padding: 8px;
+    text-align: left;  /* Aligns text to the left within the h1 */
 }
-</style>
 
-<h2>Understanding passion beyond the metrics of economic incentive and global impact.</h2>
+.container h1 a {
+    display: inline-block;
+    width: fit-content;
+    padding: 8px;
+    color: black;
+    text-decoration: none;
+    font-size: 32px;
+    font-family: NimbusRoman;
+    transition: background-color 0.3s ease;
+    text-align: left;  /* Ensures link text is left-aligned */
+}
 
-<div class="section">
-  <div class="book-list">
+.container h1 a:hover {
+    background-color: yellow;
+}
 
-    <div class="book">
-      <h3><a href="wheat-corn.html">What money can&rsquo;t buy - Michael Sandel</a></h3>
-      <img src="readlinglist1imgs/whatmoneycantbuy.jpg" alt="Cover of What Money Can&rsquo;t Buy by Michael Sandel">
-    </div>
-
-    <div class="book">
-      <h3><a href="sie-exam.html">The tyranny of merit - Michael Sandel</a></h3>
-      <img src="readlinglist1imgs/thetyrannyofmerit.jpg" alt="Cover of The Tyranny of Merit by Michael Sandel">
-    </div>
-
-    <div class="book">
-      <h3><a href="sie-exam.html">Working - Studs Terkel</a></h3>
-      <img src="readlinglist1imgs/working.jpg" alt="Cover of Working by Studs Terkel">
-    </div>
-
-    <div class="book">
-      <h3><a href="sie-exam.html">The pleasures and sorrows of work - Alain de Botton</a></h3>
-      <img src="readlinglist1imgs/pleasuresandsorrowsofwork.jpg" alt="Cover of The Pleasures and Sorrows of Work by Alain de Botton">
-    </div>
-
-    <div class="book">
-      <h3><a href="sie-exam.html">Flow - Mihaly Csikszentmihalyi</a></h3>
-      <img src="readlinglist1imgs/flow.png" alt="Cover of Flow by Mihaly Csikszentmihalyi">
-    </div>
-
-    <div class="book">
-      <h3><a href="sie-exam.html">The craftsman - Richard Sennett</a></h3>
-      <img src="readlinglist1imgs/thecraftsman.jpg" alt="Cover of The Craftsman by Richard Sennett">
-    </div>
-
-    <!-- Check these two image filenames against your folder -->
-    <div class="book">
-      <h3><a href="#">Finite and infinite games - James Carse</a></h3>
-      <img src="readlinglist1imgs/finiteandinfinitegames.jpg" alt="Cover of Finite and Infinite Games by James Carse">
-    </div>
-
-    <div class="book">
-      <h3><a href="#">Four thousand weeks - Oliver Burkeman</a></h3>
-      <img src="readlinglist1imgs/fourthousandweeks.jpg" alt="Cover of Four Thousand Weeks by Oliver Burkeman">
-    </div>
-
-  </div>
-</div>
+.container:hover h1 {
+    background-color: yellow;
+}
