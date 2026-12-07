@@ -27,6 +27,16 @@
   aspect-ratio: 5 / 8;     /* 500px wide gives 800px tall */
   object-fit: cover;
 }
+
+.section .book-list .book img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: 5 / 8;
+  object-fit: cover;
+}
 </style>
 
 <h2>Understanding passion beyond the metrics of economic incentive and global impact.</h2>
