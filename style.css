@@ -115,7 +115,9 @@ span {
 }
 
 .container img {
-  max-width: 100%;
-  height: auto;
-  display: block; /* Removes tiny extra whitespace below the image */
+  width: 200px;       /* Replace with your first image's width */
+  height: 300px;      /* Replace with your first image's height */
+  object-fit: cover;  /* Prevents stretching by cropping excess edges cleanly */
+  display: block;
 }
+
